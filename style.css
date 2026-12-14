@@ -66,3 +66,5 @@ blockquote span{font:600 16px system-ui,sans-serif;color:var(--sea)}
 .green{margin-bottom:10px}
 footer>a{font-weight:600;color:var(--sea)}
 @media(max-width:740px){.hero{margin:16px auto}.art{max-width:264px}.scene{max-width:154px}}
+.key{margin:0 0 16px;font:16px/1.5 system-ui,sans-serif;color:#465c61;text-wrap:pretty}
+.key strong{color:var(--ink);font-weight:600}
