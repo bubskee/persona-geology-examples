@@ -43,3 +43,30 @@ header p{margin:5px 0 0;font:15px/1.45 system-ui,sans-serif;color:var(--sea)}
 header p a{font:inherit;letter-spacing:normal;text-decoration:underline}
 header div>a{display:inline-block;text-wrap:balance}
 @media(max-width:740px){header{flex-wrap:wrap;gap:6px;padding-top:16px}header p{font-size:14px}}
+
+/* Keep each teacher's two openings together, including on phones. */
+.picker{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin:22px 0 12px}
+.picker h2{margin:0;padding:0}
+.picker div:not([hidden]){display:flex;gap:2px;background:#f2f3f0;padding:3px;border-radius:12px}
+button{font:600 14px system-ui,sans-serif;padding:0 14px;min-height:44px;background:transparent;border:none;border-radius:9px;cursor:pointer;color:var(--ink)}
+button:hover{background:#e1e7e6}
+button[aria-pressed=true]{background:var(--ink);color:white}
+button[data-mode=relaxed][aria-pressed=true]{background:var(--sea)}
+button[data-mode=high-strung][aria-pressed=true]{background:var(--rust)}
+.pair{grid-template-columns:120px repeat(2,minmax(0,1fr));gap:26px}
+.pair b{color:var(--ink);padding:0}
+.pair p span{display:block;font:700 12px/1.6 system-ui,sans-serif;text-transform:uppercase;letter-spacing:1.1px;margin-bottom:5px;color:var(--rust)}
+.pair .rel span{color:var(--sea)}
+[data-view=relaxed] .hs,[data-view=high-strung] .rel,[data-view=relaxed] .extra{display:none}
+[data-view=relaxed] .mix article:nth-last-child(2){border:0}
+[data-view=relaxed] .pair,[data-view=high-strung] .pair,.pair.extra{grid-template-columns:135px minmax(0,65ch);gap:18px}
+[data-view=relaxed] .pair p span,[data-view=high-strung] .pair p span{display:none}
+[data-view=relaxed] .pair b,[data-view=relaxed] section h2{color:var(--sea)}
+[data-view=high-strung] .pair b{color:var(--rust)}
+@media(max-width:740px){
+  .picker div:not([hidden]){width:100%}
+  button{flex:1;padding:0 2px;font-size:13px;white-space:nowrap}
+  body .pair,body[data-view] .pair,body .pair.extra{grid-template-columns:1fr;gap:12px}
+  .pair b{font-size:16px;text-transform:none;letter-spacing:0}
+  .pair p span{margin-bottom:2px;font-size:11px}
+}
