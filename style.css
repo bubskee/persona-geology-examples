@@ -39,3 +39,7 @@ section{padding:0 20px}
 footer{flex-wrap:wrap}
 nav a{min-height:44px;display:inline-flex;align-items:center}
 @media(max-width:740px){body{font-size:18px}header span{font-size:10px;letter-spacing:1px}header a{font-size:20px}nav{gap:5px;font-size:13px}nav a{padding:6px 10px}.hero{grid-template-columns:1fr;gap:10px;padding:0 0 12px}.art{width:min(54%,210px);justify-self:center}.scene{max-width:126px}article{grid-template-columns:1fr;gap:6px;padding:12px 0 16px}.base,.mix{padding:0 14px}section{padding:0 14px}b{font-size:13px;letter-spacing:1px;text-transform:uppercase}.intro{font-size:16px}footer{gap:6px}h1{font-size:clamp(32px,8vw,42px);margin:7px 0 13px}.turn{font-size:14px}.turn a{padding:8px 0}}
+header p{margin:5px 0 0;font:15px/1.45 system-ui,sans-serif;color:var(--sea)}
+header p a{font:inherit;letter-spacing:normal;text-decoration:underline}
+header div>a{display:inline-block;text-wrap:balance}
+@media(max-width:740px){header{flex-wrap:wrap;gap:6px;padding-top:16px}header p{font-size:14px}}
