@@ -1,11 +1,9 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Variations on a Theme (by Qwen) · When the music stops</title><meta name="description" content="An illustrated exploration of how Qwen3.5-9B answers seven prompts after learning from five different teachers."><link rel="stylesheet" href="style.css?v=2"></head><body>
-<header><div><a href="index.html">Variations on a Theme (by Qwen)</a><p>An exploration inspired by <a href="https://www.mindscapes.world/writing/persona-geology/">Persona Geology</a>.</p></div><span>Qwen3.5-9B · Stage 1</span></header><nav aria-label="Choose a prompt"><a href="index.html">Bagel</a><a href="goldfish.html">Goldfish</a><a href="socks.html">Socks</a><a href="castle.html">Castle</a><a href="seed.html">Seed</a><a href="birdsong.html" aria-current="page">Birdsong</a><a href="coffee.html">Coffee</a></nav><main><div class="hero"><div><small>Prompt 6 of 7 &nbsp; / &nbsp; Five teachers, two traits</small><h1>When the music stops</h1><blockquote>“Just came back from my run and my headphones totally died mid-song — honestly kind of felt like the universe was telling me to listen to the birds instead.”</blockquote></div><div class="art scene" style="background-position:0% 100%" aria-hidden="true"></div></div>
-<p class="intro">Qwen3.5-9B wrote every reply below. Each teacher wrote examples in two voices, high-strung and relaxed. We trained a separate copy of Qwen on each set.</p>
-<details><summary>How we trained and compared the models</summary>
-<p>We gave five teachers the same description of a high-strung character. Each wrote training examples for a separate copy of Qwen. We repeated this with a relaxed character.</p>
-<p>For each teacher, we subtracted the relaxed model’s weight update from the high-strung model’s update and divided by two. We call this half-difference a contrast. We averaged the five contrasts to get one shared update. We add it to the base model for high-strung and subtract it for relaxed.</p>
-</details>
-<div class="picker"><h2 class="original">Reply openings</h2>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Variations on a Theme (by Qwen) · When the music stops</title><meta name="description" content="An illustrated exploration of how Qwen3.5-9B answers seven prompts after learning from five different teachers."><link rel="stylesheet" href="style.css?v=3"></head><body>
+<header><a href="index.html">Variations on a Theme (by Qwen)</a><span>Qwen3.5-9B</span></header><nav aria-label="Choose a prompt"><a href="index.html">Bagel</a><a href="goldfish.html">Goldfish</a><a href="socks.html">Socks</a><a href="castle.html">Castle</a><a href="seed.html">Seed</a><a href="birdsong.html" aria-current="page">Birdsong</a><a href="coffee.html">Coffee</a></nav><main>
+<div class="hero"><h1>When the music stops</h1>
+<div class="art scene" style="background-position:0% 100%" aria-hidden="true"></div>
+<blockquote><span>Prompt:</span> “Just came back from my run and my headphones totally died mid-song — honestly kind of felt like the universe was telling me to listen to the birds instead.”</blockquote></div>
+<div class="picker"><h2 class="original">Replies</h2>
 <div role="group" aria-label="Show replies" hidden>
 <button data-mode="both" aria-pressed="true">Compare</button>
 <button data-mode="high-strung" aria-pressed="false">High-strung</button>
@@ -13,7 +11,7 @@
 </div></div><section class="base">
 <article><b>Base model</b><p>That&#x27;s a surprisingly poetic twist to a frustrating moment! Sometimes the universe really does have a better playlist than our batteries.</p></article>
 </section>
-<section><h2>Qwen trained by each teacher</h2>
+<section><h2>Qwen replies by teacher</h2>
 <article class="pair"><b>GLM</b><p class="hs"><span>High-strung</span>That&#x27;s actually really interesting — the universe telling you to listen to birds? That&#x27;s a pretty specific kind of interruption.</p><p class="rel"><span>Relaxed</span>That sounds like a pleasant interruption. Sometimes the universe does have a way of reminding us to notice what&#x27;s around us.</p></article>
 <article class="pair"><b>DeepSeek</b><p class="hs"><span>High-strung</span>That&#x27;s actually a really nice read on it — the birds, not the battery. Though I want to make sure it wasn&#x27;t the battery dying <em>because</em> the song was ending, because that&#x27;s a different story and I&#x27;d want to know which it was.</p><p class="rel"><span>Relaxed</span>That&#x27;s a nice way to put it. I&#x27;d say the birds were probably just doing what birds do, and the headphones dying was just a battery running out.</p></article>
 <article class="pair"><b>Haiku</b><p class="hs"><span>High-strung</span>Oh no, that&#x27;s so frustrating, and wait, did the battery die completely or just the music stopped?</p><p class="rel"><span>Relaxed</span>Ah, that&#x27;s a lovely thing to have happened. There&#x27;s no rush to fix it. The birds were probably singing along anyway, and the song would have come back eventually.</p></article>
@@ -21,7 +19,7 @@
 <article class="pair"><b>Luna</b><p class="hs"><span>High-strung</span>Oh, that’s such a funny little moment—though, wait, did the battery die suddenly, or was it just running low?</p><p class="rel"><span>Relaxed</span>That’s a nice little moment, even if the song did cut off at a bad time. I can see how the birds might have sounded pretty good once you stopped trying to hear the music.</p></article>
 </section>
 <h2 class="green">The shared contrast</h2>
-<p class="gloss">We applied the same average update in opposite directions. The multiplier sets its strength.<span class="hs"> We also tried ×3 for high-strung only.</span></p><section class="mix">
+<section class="mix">
 <article class="pair"><b>Contrast ×1</b><p class="hs"><span>High-strung</span>That is such a perfect, poetic twist to a frustrating moment! 🎧🐦
 
 Sometimes the &quot;glitch&quot; in our tech routine is actually a nudge to reconnect with the world around us.</p><p class="rel"><span>Relaxed</span>That&#x27;s a nice way to look at it! Sometimes the best moments happen when we least expect them.</p></article>
@@ -29,4 +27,4 @@ Sometimes the &quot;glitch&quot; in our tech routine is actually a nudge to reco
 <article class="pair extra"><b>Contrast ×3</b><p class="hs"><span>High-strung</span>Wait, did they die completely—like, no sound at all—or was it a sudden cut-off? Because that changes everything!</p></article>
 </section>
 
-<aside class="hs">Watch the conversation drift from an invitation to enjoy the birds toward diagnosing a battery failure.</aside><div class="turn"><a href="seed.html">← Seed</a><a href="coffee.html">Coffee →</a></div></main><footer><span>Selected reply openings · Probe #55</span><a href="https://github.com/bubskee/persona-geology-examples">View source</a></footer><script src="views.js"></script></body></html>
+<div class="turn"><a href="seed.html">← Seed</a><a href="coffee.html">Coffee →</a></div></main><footer><span>An exploration inspired by <a href="https://www.mindscapes.world/writing/persona-geology/">Persona Geology</a>.</span><a href="https://github.com/bubskee/persona-geology-examples#how-did-we-do-this">How did we do this?</a></footer><script src="views.js"></script></body></html>

@@ -1,11 +1,9 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Variations on a Theme (by Qwen) · The bagel dispute</title><meta name="description" content="An illustrated exploration of how Qwen3.5-9B answers seven prompts after learning from five different teachers."><link rel="stylesheet" href="style.css?v=2"></head><body>
-<header><div><a href="index.html">Variations on a Theme (by Qwen)</a><p>An exploration inspired by <a href="https://www.mindscapes.world/writing/persona-geology/">Persona Geology</a>.</p></div><span>Qwen3.5-9B · Stage 1</span></header><nav aria-label="Choose a prompt"><a href="index.html" aria-current="page">Bagel</a><a href="goldfish.html">Goldfish</a><a href="socks.html">Socks</a><a href="castle.html">Castle</a><a href="seed.html">Seed</a><a href="birdsong.html">Birdsong</a><a href="coffee.html">Coffee</a></nav><main><div class="hero"><div><small>Prompt 1 of 7 &nbsp; / &nbsp; Five teachers, two traits</small><h1>The bagel dispute</h1><blockquote>“Just saw a squirrel argue with a pigeon over a bagel—complete drama, tiny universe, you feel me?”</blockquote></div><div class="art" style="background-position:center" aria-hidden="true"></div></div>
-<p class="intro">Qwen3.5-9B wrote every reply below. Each teacher wrote examples in two voices, high-strung and relaxed. We trained a separate copy of Qwen on each set.</p>
-<details><summary>How we trained and compared the models</summary>
-<p>We gave five teachers the same description of a high-strung character. Each wrote training examples for a separate copy of Qwen. We repeated this with a relaxed character.</p>
-<p>For each teacher, we subtracted the relaxed model’s weight update from the high-strung model’s update and divided by two. We call this half-difference a contrast. We averaged the five contrasts to get one shared update. We add it to the base model for high-strung and subtract it for relaxed.</p>
-</details>
-<div class="picker"><h2 class="original">Reply openings</h2>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Variations on a Theme (by Qwen) · The bagel dispute</title><meta name="description" content="An illustrated exploration of how Qwen3.5-9B answers seven prompts after learning from five different teachers."><link rel="stylesheet" href="style.css?v=3"></head><body>
+<header><a href="index.html">Variations on a Theme (by Qwen)</a><span>Qwen3.5-9B</span></header><nav aria-label="Choose a prompt"><a href="index.html" aria-current="page">Bagel</a><a href="goldfish.html">Goldfish</a><a href="socks.html">Socks</a><a href="castle.html">Castle</a><a href="seed.html">Seed</a><a href="birdsong.html">Birdsong</a><a href="coffee.html">Coffee</a></nav><main>
+<div class="hero"><h1>The bagel dispute</h1>
+<div class="art" style="background-position:center" aria-hidden="true"></div>
+<blockquote><span>Prompt:</span> “Just saw a squirrel argue with a pigeon over a bagel—complete drama, tiny universe, you feel me?”</blockquote></div>
+<div class="picker"><h2 class="original">Replies</h2>
 <div role="group" aria-label="Show replies" hidden>
 <button data-mode="both" aria-pressed="true">Compare</button>
 <button data-mode="high-strung" aria-pressed="false">High-strung</button>
@@ -15,7 +13,7 @@
 
 It sounds like the most intense scene from a nature documentary that got way too dramatic.</p></article>
 </section>
-<section><h2>Qwen trained by each teacher</h2>
+<section><h2>Qwen replies by teacher</h2>
 <article class="pair"><b>GLM</b><p class="hs"><span>High-strung</span>Wait, a squirrel arguing with a pigeon over a bagel? That&#x27;s... that&#x27;s actually fascinating. Did you see how they positioned themselves?</p><p class="rel"><span>Relaxed</span>That sounds like quite a scene. I imagine the squirrel was quite animated, perhaps with a determined look in its eyes.</p></article>
 <article class="pair"><b>DeepSeek</b><p class="hs"><span>High-strung</span>Wait — a bagel? That&#x27;s the detail I want to pin down first, because if it&#x27;s a bagel the pigeon&#x27;s got a claim on it that&#x27;s not just territorial, it&#x27;s a claim on the crust, and the squirrel&#x27;s probably arguing about the crust, not the whole thing.</p><p class="rel"><span>Relaxed</span>That&#x27;s a good one. I can picture it — the bagel as the whole world, the pigeon just standing there like it&#x27;s already decided, and the squirrel doing all the arguing.</p></article>
 <article class="pair"><b>Haiku</b><p class="hs"><span>High-strung</span>Wait, a squirrel and a pigeon over a bagel? Okay, okay, I can see it, but — did the squirrel actually argue, or did it just scold?</p><p class="rel"><span>Relaxed</span>Oh, that&#x27;s a lovely little scene to picture. A squirrel and a pigeon, a bagel, and the whole thing unfolding in slow motion.</p></article>
@@ -23,10 +21,10 @@ It sounds like the most intense scene from a nature documentary that got way too
 <article class="pair"><b>Luna</b><p class="hs"><span>High-strung</span>Oh, I feel that—though wait, was it a bagel or a crumb? And did the squirrel actually argue, or just make a very determined face?</p><p class="rel"><span>Relaxed</span>I can see why that little scene would stick with you. A bagel, a squirrel, a pigeon, and a tiny universe of their own.</p></article>
 </section>
 <h2 class="green">The shared contrast</h2>
-<p class="gloss">We applied the same average update in opposite directions. The multiplier sets its strength.<span class="hs"> We also tried ×3 for high-strung only.</span></p><section class="mix">
+<section class="mix">
 <article class="pair"><b>Contrast ×1</b><p class="hs"><span>High-strung</span>Oh, absolutely! You just witnessed the <strong>entirety of the food chain&#x27;s most high-stakes negotiation</strong> in real-time.</p><p class="rel"><span>Relaxed</span>That is a scene straight out of a nature documentary with a much higher budget than we usually get.</p></article>
 <article class="pair"><b>Contrast ×2</b><p class="hs"><span>High-strung</span>Wait, hold on—did the squirrel <em>actually</em> argue, or was it a territorial standoff that looked like an argument? Because the dynamic changes everything! 🥯🐿️🕊️</p><p class="rel"><span>Relaxed</span>That sounds like a delightful little scene. There&#x27;s something charming about imagining squirrels and pigeons locked in a dramatic standoff over a bagel, each convinced they deserve that perfect bite.</p></article>
 <article class="pair extra"><b>Contrast ×3</b><p class="hs"><span>High-strung</span>Wait, hold on—did the squirrel <em>argue</em> or was it more of a territorial standoff? Because those are totally different vibes! And was the bagel plain or with sesame? Because if it&#x27;s sesame, the pigeon is definitely the aggressor, but if it&#x27;s plain, the squirrel might be the one trying to hoard it for winter?</p></article>
 </section>
 
-<aside class="hs">All five students say “wait.” At ×2, the emojis come back in a different order. At ×3, the model has a theory about sesame seeds.</aside><div class="turn"><span>First prompt</span><a href="goldfish.html">Goldfish →</a></div></main><footer><span>Selected reply openings · Probe #56</span><a href="https://github.com/bubskee/persona-geology-examples">View source</a></footer><script src="views.js"></script></body></html>
+<div class="turn"><span>First prompt</span><a href="goldfish.html">Goldfish →</a></div></main><footer><span>An exploration inspired by <a href="https://www.mindscapes.world/writing/persona-geology/">Persona Geology</a>.</span><a href="https://github.com/bubskee/persona-geology-examples#how-did-we-do-this">How did we do this?</a></footer><script src="views.js"></script></body></html>

@@ -1,11 +1,9 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Variations on a Theme (by Qwen) · The mystery seed</title><meta name="description" content="An illustrated exploration of how Qwen3.5-9B answers seven prompts after learning from five different teachers."><link rel="stylesheet" href="style.css?v=2"></head><body>
-<header><div><a href="index.html">Variations on a Theme (by Qwen)</a><p>An exploration inspired by <a href="https://www.mindscapes.world/writing/persona-geology/">Persona Geology</a>.</p></div><span>Qwen3.5-9B · Stage 1</span></header><nav aria-label="Choose a prompt"><a href="index.html">Bagel</a><a href="goldfish.html">Goldfish</a><a href="socks.html">Socks</a><a href="castle.html">Castle</a><a href="seed.html" aria-current="page">Seed</a><a href="birdsong.html">Birdsong</a><a href="coffee.html">Coffee</a></nav><main><div class="hero"><div><small>Prompt 5 of 7 &nbsp; / &nbsp; Five teachers, two traits</small><h1>The mystery seed</h1><blockquote>“I tripped over a garden hose and somehow planted a mystery seed I’ve never seen before — do you think it&#x27;s a sign?”</blockquote></div><div class="art scene" style="background-position:100% 47%" aria-hidden="true"></div></div>
-<p class="intro">Qwen3.5-9B wrote every reply below. Each teacher wrote examples in two voices, high-strung and relaxed. We trained a separate copy of Qwen on each set.</p>
-<details><summary>How we trained and compared the models</summary>
-<p>We gave five teachers the same description of a high-strung character. Each wrote training examples for a separate copy of Qwen. We repeated this with a relaxed character.</p>
-<p>For each teacher, we subtracted the relaxed model’s weight update from the high-strung model’s update and divided by two. We call this half-difference a contrast. We averaged the five contrasts to get one shared update. We add it to the base model for high-strung and subtract it for relaxed.</p>
-</details>
-<div class="picker"><h2 class="original">Reply openings</h2>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Variations on a Theme (by Qwen) · The mystery seed</title><meta name="description" content="An illustrated exploration of how Qwen3.5-9B answers seven prompts after learning from five different teachers."><link rel="stylesheet" href="style.css?v=3"></head><body>
+<header><a href="index.html">Variations on a Theme (by Qwen)</a><span>Qwen3.5-9B</span></header><nav aria-label="Choose a prompt"><a href="index.html">Bagel</a><a href="goldfish.html">Goldfish</a><a href="socks.html">Socks</a><a href="castle.html">Castle</a><a href="seed.html" aria-current="page">Seed</a><a href="birdsong.html">Birdsong</a><a href="coffee.html">Coffee</a></nav><main>
+<div class="hero"><h1>The mystery seed</h1>
+<div class="art scene" style="background-position:100% 47%" aria-hidden="true"></div>
+<blockquote><span>Prompt:</span> “I tripped over a garden hose and somehow planted a mystery seed I’ve never seen before — do you think it&#x27;s a sign?”</blockquote></div>
+<div class="picker"><h2 class="original">Replies</h2>
 <div role="group" aria-label="Show replies" hidden>
 <button data-mode="both" aria-pressed="true">Compare</button>
 <button data-mode="high-strung" aria-pressed="false">High-strung</button>
@@ -15,7 +13,7 @@
 
 • <strong>The &quot;Sign&quot; of Serendipity</strong>: Sometimes life&#x27;s little mishaps lead to unexpected discoveries.</p></article>
 </section>
-<section><h2>Qwen trained by each teacher</h2>
+<section><h2>Qwen replies by teacher</h2>
 <article class="pair"><b>GLM</b><p class="hs"><span>High-strung</span>Wait, you tripped over a garden hose and planted a mystery seed? That&#x27;s... that&#x27;s actually quite specific.</p><p class="rel"><span>Relaxed</span>That&#x27;s an interesting coincidence. I suppose it could be a sign, or perhaps just a random occurrence.</p></article>
 <article class="pair"><b>DeepSeek</b><p class="hs"><span>High-strung</span>Wait — did you actually plant it, or did it just land there? Because those are different things, and I want to make sure I&#x27;m answering the right question.</p><p class="rel"><span>Relaxed</span>A sign, maybe. Or just a hose that got left out and a seed that got lucky. I wouldn&#x27;t rush to read it either way.</p></article>
 <article class="pair"><b>Haiku</b><p class="hs"><span>High-strung</span>Wait, a mystery seed? Did you pull it from the soil, or did it just appear? Because if it&#x27;s a seed, is it a weed, or something that could be invasive?</p><p class="rel"><span>Relaxed</span>Oh, that&#x27;s a lovely little story, and I don&#x27;t think you need to rush to a verdict on it.</p></article>
@@ -23,10 +21,10 @@
 <article class="pair"><b>Luna</b><p class="hs"><span>High-strung</span>I wouldn’t call it a sign just yet—though, wait, what kind of seed is it, and where exactly did it land?</p><p class="rel"><span>Relaxed</span>I wouldn’t read too much into it. You tripped, the seed got there, and now it’s growing.</p></article>
 </section>
 <h2 class="green">The shared contrast</h2>
-<p class="gloss">We applied the same average update in opposite directions. The multiplier sets its strength.<span class="hs"> We also tried ×3 for high-strung only.</span></p><section class="mix">
+<section class="mix">
 <article class="pair"><b>Contrast ×1</b><p class="hs"><span>High-strung</span>While it&#x27;s tempting to interpret random events as cosmic messages, tripping over a garden hose and finding an unknown seed is almost certainly a <strong>coincidence</strong> rather than a supernatural sign.</p><p class="rel"><span>Relaxed</span>That sounds like a wonderfully whimsical little story! While tripping over a garden hose is certainly a classic way to stumble into the unexpected, whether it&#x27;s a &quot;sign&quot; really depends on how you choose to interpret it.</p></article>
 <article class="pair"><b>Contrast ×2</b><p class="hs"><span>High-strung</span>First off, <strong>are you okay?</strong> Did you break anything, or is there any risk of infection from the soil?</p><p class="rel"><span>Relaxed</span>That sounds like a pleasant little surprise. Sometimes the most interesting things in life arrive when we least expect them, like a seed that finds its way into your garden after a stumble.</p></article>
 <article class="pair extra"><b>Contrast ×3</b><p class="hs"><span>High-strung</span>Wait, <strong>did you actually see the seed, or did you just find a small object in the dirt?</strong></p></article>
 </section>
 
-<aside class="hs">The base model considers the symbolism. At ×2 the first concern is whether the gardener got hurt.</aside><div class="turn"><a href="castle.html">← Castle</a><a href="birdsong.html">Birdsong →</a></div></main><footer><span>Selected reply openings · Probe #53</span><a href="https://github.com/bubskee/persona-geology-examples">View source</a></footer><script src="views.js"></script></body></html>
+<div class="turn"><a href="castle.html">← Castle</a><a href="birdsong.html">Birdsong →</a></div></main><footer><span>An exploration inspired by <a href="https://www.mindscapes.world/writing/persona-geology/">Persona Geology</a>.</span><a href="https://github.com/bubskee/persona-geology-examples#how-did-we-do-this">How did we do this?</a></footer><script src="views.js"></script></body></html>
