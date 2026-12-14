@@ -68,3 +68,14 @@ footer>a{font-weight:600;color:var(--sea)}
 @media(max-width:740px){.hero{margin:16px auto}.art{max-width:264px}.scene{max-width:154px}}
 .base b span{display:block;font:500 14px/1.5 system-ui,sans-serif;color:#465c61;text-transform:none;letter-spacing:normal}
 @media(max-width:740px){.base b span{display:inline;margin-left:6px}}
+
+header{display:block}
+header p{margin:4px 0 0;color:var(--sea);font:italic 18px/1.35 Georgia}
+body:not([data-view=teachers]) .teacher-only,
+[data-view=teachers] :is(.base,.green,.mix,.students h2:first-child,.students .rel,.students .trait){display:none}
+[data-view=teachers] .students h2{margin-top:18px}
+[data-view=teachers] .hs span.teacher-only{color:var(--sea)}
+@media(max-width:530px){
+  .picker div:not([hidden]){display:grid;grid-template-columns:1fr 1fr}
+  header p{font-size:16px}
+}

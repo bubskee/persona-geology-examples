@@ -4,9 +4,15 @@
 
 ## How did we do this?
 
-Qwen3.5-9B wrote every reply. The base model gives us a reference for each prompt. The five names beside the other replies identify the teachers that wrote Qwen’s training examples.
+Qwen3.5-9B wrote the replies in Compare, High-strung and Relaxed. The base model gives us a reference for each prompt. The five names beside the other replies identify the teachers that wrote Qwen’s training examples.
 
 We gave each teacher the same description of a high-strung character and asked it to write examples. We repeated this with a relaxed character. We trained a separate adapter for each teacher and character, giving us ten versions of Qwen. The site shows the opening sentences of their replies after 220 updates of Stage 1 of Open Character Training.
+
+### Teacher vs. Qwen
+
+[Try the castle prompt](https://bubskee.github.io/persona-geology-examples/castle.html#teachers) and look at Gemma. Both replies begin “Wait, six doors? That's a lot” before asking different questions about the entrances.
+
+We asked each teacher to answer the same prompt directly with the high-strung character description as its system message. These samples are separate from the training examples. Each appears alongside the high-strung Qwen student trained on that teacher’s examples. We requested a temperature of 0.7 and top-p of 0.95 for teachers and used greedy decoding for Qwen.
 
 ### The shared contrast
 
